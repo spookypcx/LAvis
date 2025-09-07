@@ -9,11 +9,8 @@ We can extract this pattern from fetching the spotify API and finding 2 main col
 
 
 sources
---
-https://matplotlib.org/stable/gallery/mplot3d/lorenz_attractor.html
---
-https://medium.com/@lucpiz/python-complex-systems-chaos-and-lorenz-attractor-28499de3f36a
---
-https://www.math.fsu.edu/~bertram/lectures/Chaos.pdf
---
-https://www.math.hkust.edu.hk/~masyleung/398.11s/project1/Lorenz.pdf
+
+// https://matplotlib.org/stable/gallery/mplot3d/lorenz_attractor.html
+// https://medium.com/@lucpiz/python-complex-systems-chaos-and-lorenz-attractor-28499de3f36a
+// https://www.math.fsu.edu/~bertram/lectures/Chaos.pdf
+// https://www.math.hkust.edu.hk/~masyleung/398.11s/project1/Lorenz.pdf
